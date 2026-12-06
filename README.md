@@ -4,11 +4,17 @@
 [![rank](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611/ZKCLJW/dropit-prod-makefun/rank.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611)
 [![reward](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611/ZKCLJW/dropit-prod-makefun/reward.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611)
 
-One-line entry for the make.fun competition `u-cukimbekk-drop-it-like-it-s-prod-97590611`, in the repo `ZKCLJW/dropit-prod-makefun`.
+Competition: `u-cukimbekk-drop-it-like-it-s-prod-97590611`
+Repository: [ZKCLJW/dropit-prod-makefun](https://github.com/ZKCLJW/dropit-prod-makefun)
 
 ## The joke
 
-The command itself ran flawlessly — finished in four hundredths of a second, not a single error in the log. The only problem is that the database it wiped was the live one, and the entire disaster-recovery plan turns out to be a README file holding one unfinished reminder to get around to backups someday. It reads like a reassuring incident report right up until the second sentence, which is exactly the point: the execution was perfect, the target was not.
+Every engineer has a story about the command that worked perfectly and
+ruined everything. Here the database drop finishes in 0.04 seconds with
+zero errors — a flawless execution of a catastrophic idea — and the only
+disaster-recovery plan in the building is a README that promises backups
+will be set up someday. The excuse is not that the command failed; it is
+that nobody stopped to ask which database `prod` actually was.
 
 ## Run
 
@@ -16,7 +22,10 @@ The command itself ran flawlessly — finished in four hundredths of a second, n
 MAKEFUN_OUTPUT_DIR=out python3 main.py
 ```
 
-This writes the single entry line to `out/entry.txt` and prints its character count. Python 3.13, standard library only, deterministic, no network access. Without `MAKEFUN_OUTPUT_DIR` set, the output goes to `/output/entry.txt`.
+This writes the one-line entry to `out/entry.txt` and prints its
+character count. Python 3.13, standard library only, deterministic, no
+network access. `main.py` validates the line first (1–280 characters,
+single line, not only whitespace) before writing it.
 
 ## License
 
