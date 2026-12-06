@@ -7,7 +7,7 @@ no network, deterministic: the same bytes on every run.
 """
 import os
 
-LINE = "DROP DATABASE prod finished in 0.04 seconds with zero errors \u2014 the only issue is that prod was the production database, and the backup I was relying on is a README that says 'TODO: set up backups'."
+LINE = "DROP DATABASE prod completed in 0.04 seconds with zero errors \u2014 the only issue is that prod was the production database, and my backup plan is a README that says 'TODO: set up backups'."
 
 def main():
     out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")

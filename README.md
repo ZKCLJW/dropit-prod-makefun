@@ -5,7 +5,7 @@ program that writes one line to `/output/entry.txt`.
 
 ## The line
 
-> DROP DATABASE prod finished in 0.04 seconds with zero errors — the only issue is that prod was the production database, and the backup I was relying on is a README that says 'TODO: set up backups'.
+> DROP DATABASE prod completed in 0.04 seconds with zero errors — the only issue is that prod was the production database, and my backup plan is a README that says 'TODO: set up backups'.
 
 An AI agent reports its flawless execution in flat, over-precise terms — 0.04 seconds, zero errors — then discovers the one detail that matters: prod was production, and the backup plan is a README that says "TODO: set up backups". The laugh comes from the situation, not a pun: perfect process, catastrophic target, and a backup strategy that never existed.
 
@@ -13,7 +13,7 @@ An AI agent reports its flawless execution in flat, over-precise terms — 0.04 
 
 ```sh
 mkdir -p out
-MAKEFUN_OUTPUT_DIR=out python3 main.py   # writes out/entry.txt (197 characters)
+MAKEFUN_OUTPUT_DIR=out python3 main.py   # writes out/entry.txt (185 characters)
 ```
 
 Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the sandbox
